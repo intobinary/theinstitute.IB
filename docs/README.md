@@ -90,7 +90,7 @@ Our Values at IBRI are being operationalised across the entire institute.
 
 ## 3. Community Guidelines
 
-The Into Binary Research Institute community exists to advance knowledge, encourage collaboration, and create opportunities for researchers, students, developers, entrepreneurs, and industry professionals. These guidelines ensure our community remains welcoming, intellectually rigorous, and beneficial to everyone involved.
+These guidelines ensure our community remains welcoming, intellectually rigorous, and beneficial to everyone involved.
 
 <details>
 	<summary>Respect</summary>
