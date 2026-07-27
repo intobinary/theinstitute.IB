@@ -90,16 +90,63 @@ Our Values at IBRI are being operationalised across the entire institute.
 
 ## 3. Community Guidelines
 
+The Into Binary Research Institute community exists to advance knowledge, encourage collaboration, and create opportunities for researchers, students, developers, entrepreneurs, and industry professionals. These guidelines ensure our community remains welcoming, intellectually rigorous, and beneficial to everyone involved.
+
 <details>
 	<summary>Respect</summary>
+
+<p>Respect is the foundation of every interaction within IBRI. We encourage open discussion, constructive disagreement, and critical thinking, but these must always be expressed professionally and respectfully. We welcome people from different educational backgrounds, cultures, industries, and levels of experience. Every member deserves to participate without fear of ridicule, harassment, discrimination, or hostility.</p>
+
+<p>Research grows through questioning, not through attacking people. Challenge ideas with evidence, curiosity, and professionalism while treating every member with dignity.</p>
+
+<pre>
+	Anti Behavior of RESPECT:
+	- Personal attacks or insults
+	- Harassment, discrimination or bullying
+	- Public shaming of community members
+	- Sharing confidential conversations without permission
+	- Intentionally spreading misinformation
+	- Dismissing questions simply because someone is inexperienced
+</pre>
+
 </details>
 
 <details>
 	<summary>Collaboration</summary>
+
+<p>IBRI exists because meaningful innovation rarely happens in isolation. Members are encouraged to collaborate across disciplines, contribute knowledge, review one another's work, and share opportunities that strengthen the institute. Collaboration should create value for everyone involved and promote a culture of learning rather than competition.</p>
+
+<p>Where possible, members should acknowledge contributions, credit collaborators, document shared work, and communicate clearly. We believe generosity with knowledge strengthens both individuals and the institute as a whole.</p>
+
+<pre>
+	Anti Behavior of COLLABORATION:
+	- Taking credit for another person's work
+	- Withholding important project information
+	- Creating unnecessary competition within teams
+	- Excluding contributors without reasonable cause
+	- Failing to acknowledge collaborators
+</pre>
+
 </details>
 
 <details>
-	<summary>Advertisment</summary>
+	<summary>Advertising</summary>
+
+<p>IBRI welcomes members who wish to share products, services, research opportunities, scholarships, jobs, events, publications, startups, or community initiatives. Advertising is encouraged when it genuinely provides value to our members and aligns with the mission of advancing research, education, technology, and innovation.</p>
+
+<p>Members should avoid excessive self-promotion or repetitive posting. Advertisements should be truthful, relevant, and respectful of the community. Commercial opportunities are welcome, but they should never overwhelm the educational purpose of the institute.</p>
+
+<p>IBRI also reserves the right to feature selected businesses, startups, researchers, and partners across our growing digital ecosystem as part of community promotion initiatives.</p>
+
+<pre>
+	Anti Behavior of ADVERTISING:
+	- Spam or repetitive promotional posts
+	- Misleading or deceptive advertisements
+	- Advertising illegal, unethical or harmful services
+	- Sending unsolicited promotional messages to members
+	- Posting content unrelated to research, education, technology or innovation
+</pre>
+
 </details>
 
 ## 4. Acknowledgements
